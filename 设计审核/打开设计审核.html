@@ -1,0 +1,13 @@
+﻿<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AniGif · 桌面设计审核</title><link rel="stylesheet" href="review.css"><body>
+<header class="review"><div><small>AniGif / Windows</small><h1>桌面设计评审</h1></div><nav aria-label="设计方案"></nav></header>
+<main><section class="workspace"><div class="caption"><h2 id="scheme"></h2><span id="direction"></span></div><article class="window">
+<header class="titlebar"><i class="appicon"></i><b>AniGif</b><span id="docname"></span><div class="sys"><button id="min" title="模拟最小化">─</button><button id="wide" title="切换宽视图">□</button><button id="close" title="收起预览">×</button></div></header>
+<div class="shell"><div class="commands"><button class="record" id="mainrec">选区录制</button><button id="trim">裁剪</button><button id="sub">字幕</button><button id="speed">倍速</button><span class="push"></span><button id="export">导出 GIF</button></div>
+<div class="screen"><canvas id="art" width="1125" height="438"></canvas><span id="overlayText"></span><div id="selection" hidden>拖动框选演示区域 <small>Esc 取消</small></div><div id="box"></div><div class="clipTitle"></div></div>
+<div class="transport"><button id="play" aria-label="播放或暂停">▶</button><span class="time"></span><input id="seek" type="range" aria-label="预览进度" min="0" max="100" value="32"><span id="endtime"></span></div>
+<div class="filmwrap"><div class="filmtitle"><span>片段时间线</span><b id="count"></b></div><div class="film"></div></div>
+</div><aside class="popup" hidden></aside><footer class="windowfoot"><span id="info"></span><span id="dimensions">640 × 248</span></footer>
+</article><div class="restore" hidden><button>返回编辑器</button></div></section>
+<aside class="demo"><div class="caption"><h2>桌面悬浮球</h2></div><div class="desktop"><div class="closedrow"><small>收起</small><button class="sample" aria-label="展开录制设置"></button></div><div class="divider"></div><div class="live"><small>交互预览</small><button id="orb" aria-label="展开或收起录制设置" aria-expanded="false"></button><div class="fly" hidden><div class="setting"><label for="seconds">录制时长</label><strong><output id="sout"></output> 秒</strong></div><input id="seconds" type="range" min="1" max="15" value="4"><div class="setting"><label for="fps">帧率</label><strong><output id="fout"></output> FPS</strong></div><input id="fps" type="range" min="2" max="24" value="12"><button id="floatrec" class="record">开始录制</button></div></div></div><p id="designnote"></p></aside></main>
+<footer class="reviewfoot">交互设计稿　·　录制与导出均为演示</footer>
+<script src="scenes.js"></script><script src="review.js"></script></body></html>

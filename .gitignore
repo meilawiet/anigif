@@ -1,0 +1,16 @@
+/build-temp/
+/capture-cache/
+/exports/
+/tools/ffmpeg/ffmpeg.exe
+*.part
+*.frames
+*.pdb
+*.user
+.vs/
+__pycache__/
+.env
+.env.*
+*.key
+*.pfx
+Thumbs.db
+Desktop.ini

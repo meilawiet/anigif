@@ -1,0 +1,24 @@
+{
+  "comment_text": null,
+  "core-metadata": {
+    "sha256": "6c372ed5e1c802a12060e17d68eef2a315444c7680c76640e8b8d031cd1f1d43"
+  },
+  "digests": {
+    "blake2b_256": "d90773b19acba7237928a8199c5526d9370b842bf51db457c4cbe835d7d2b9cd",
+    "md5": "141b8b03f78a919df34c7d2d68aee87e",
+    "sha256": "c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7"
+  },
+  "downloads": -1,
+  "filename": "imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl",
+  "has_sig": false,
+  "md5_digest": "141b8b03f78a919df34c7d2d68aee87e",
+  "packagetype": "bdist_wheel",
+  "python_version": "py3",
+  "requires_python": ">=3.10",
+  "size": 38893844,
+  "upload_time": "2026-11-27T09:42:32",
+  "upload_time_iso_8601": "2026-11-27T09:42:32.586565Z",
+  "url": "https://files.pythonhosted.org/packages/d9/07/73b19acba7237928a8199c5526d9370b842bf51db457c4cbe835d7d2b9cd/imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl",
+  "yanked": false,
+  "yanked_reason": null
+}

@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>AniGif · 设计试映</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="design.css">
+<body><div id="board"><header class="top"><div class="heading"><b id="headline"></b><span id="blurb"></span></div><nav></nav></header>
+<main><section class="app"><div class="title"><div class="brand"><span class="symbol"></span>AniGif</div><span class="filename">海风来信.gif</span><div class="spring"></div><button class="smallrec" data-act="setup">录制设置</button><button data-act="min" title="最小化到悬浮球">─</button><button data-act="full" title="切换大图">□</button><button data-act="close" title="收起编辑器">×</button></div>
+<div class="content"><div class="actions"><button class="record primary" data-act="new">选区录制</button><button data-act="trim">裁剪</button><button data-act="caption">字幕</button><button data-act="rate">倍速</button><div class="spring"></div><button class="save" data-act="save">导出 GIF</button></div>
+<div class="stage"><canvas id="art" width="1440" height="720"></canvas><div id="subtitle"></div><div id="select" hidden>在画面上拖框选区　·　Esc 取消</div><div id="box" hidden></div></div>
+<section class="inspector"><h3>编辑片段</h3><div class="insfields"></div></section>
+<div class="player"><span class="time"></span><div><button data-act="prev" title="上一帧"></button><button data-act="play" title="循环播放"></button><button data-act="next" title="下一帧"></button></div><span class="size">640 × 320</span></div>
+<div class="timeline"><div class="ticks"></div><div id="strip"><div id="frames"></div><div id="range"><button class="handle" id="left" aria-label="选段起点"></button><button class="handle" id="right" aria-label="选段终点"></button></div><b id="head"></b></div></div>
+<div class="bottom"><span id="stat"></span><span class="spring"></span><span id="detail"></span></div></div><aside id="pop" hidden></aside><div class="smallview" hidden><button data-act="back">返回编辑器</button></div></section>
+<aside class="side"><div class="sidetop"><h3>悬浮窗</h3><span class="spring"></span><span>点击试用</span></div>
+<div class="floatdemo"><div class="mini"><div><b>收起</b><p>点一下展开</p></div><button class="ball" data-act="orb"></button></div>
+<div class="fly"><div class="flyhead"><span class="symbol"></span><b>AniGif</b><span class="spring"></span><button title="收起" data-act="fold">⌃</button></div><div class="settings"></div><button data-act="new" class="primary">选区录制</button></div>
+<div id="live"><div class="recording"><i></i><strong>00:03.2</strong><button data-act="finish">结束录制</button></div><p>录制时常驻，点一下结束</p></div></div></aside></main>
+<footer><span>交互稿　/　录制与导出为模拟操作</span><span id="help">拖动时间线两端裁剪　·　空格播放　·　方向键逐帧</span></footer>
+</div><script src="scene.js"></script><script src="design.js"></script></body></html>
